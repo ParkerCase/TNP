@@ -1,0 +1,13 @@
+{
+  "name": "thenigerianprince",
+  "version": "1.0.0",
+  "description": "OFFICIAL ROYAL WEB PRESENCE OF HIS ROYAL HIGHNESS PRINCE ADEWALE OLUSEGUN MUHAMMADU OKONKWO III - COMPLETELY LEGITIMATE",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

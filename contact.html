@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Guestbook — ThenigerianPrince.net</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<canvas id="starfield" aria-hidden="true"></canvas>
+
+<div class="marquee-bar" role="marquee">
+  <div class="marquee-inner">
+    ★ ROYAL GUESTBOOK ★ SIGN YOUR NAME AND LEAVE A MESSAGE FOR HIS ROYAL HIGHNESS ★ ALL MESSAGES READ PERSONALLY BY THE PRINCE ★ GUESTBOOK ENTRIES ARE MONITORED (NOT BY INTERPOL) ★ &nbsp;&nbsp; ★ ROYAL GUESTBOOK ★ SIGN YOUR NAME AND LEAVE A MESSAGE FOR HIS ROYAL HIGHNESS ★
+  </div>
+</div>
+
+<header class="royal-header">
+  <div class="crown-spin" aria-hidden="true">👑</div>
+  <h1 class="site-title"><span class="rainbow">~~*~</span> THE NIGERIAN PRINCE <span class="rainbow">~*~~</span></h1>
+  <p class="subtitle blink">★ ROYAL GUESTBOOK ★</p>
+  <div class="crown-spin" aria-hidden="true">👑</div>
+</header>
+
+<nav class="royal-nav" aria-label="Main navigation">
+  <a href="/" class="nav-link">🏠 HOME</a>
+  <span class="nav-sep">|</span>
+  <a href="/about.html" class="nav-link">👑 ABOUT THE PRINCE</a>
+  <span class="nav-sep">|</span>
+  <a href="/gallery.html" class="nav-link">📸 ROYAL GALLERY</a>
+  <span class="nav-sep">|</span>
+  <a href="/transfer.html" class="nav-link">💰 CLAIM YOUR FUNDS</a>
+  <span class="nav-sep">|</span>
+  <a href="/contact.html" class="nav-link active">📖 SIGN GUESTBOOK</a>
+</nav>
+
+<main style="max-width:900px;margin:20px auto;padding:0 16px;">
+
+  <!-- SIGN THE GUESTBOOK FORM -->
+  <div class="email-container" style="margin-bottom:24px;">
+    <div class="email-from-bar">
+      <span>📖 SIGN THE ROYAL GUESTBOOK</span>
+      <span>YOUR MESSAGE WILL BE READ BY THE PRINCE PERSONALLY</span>
+    </div>
+    <div class="email-body">
+      <p class="salutation" style="font-size:14px;">LEAVE A MESSAGE FOR HIS ROYAL HIGHNESS</p>
+      <form class="prince-form" id="guestbookForm" novalidate>
+        <div class="form-row">
+          <label for="gb-name">YOUR FULL ROYAL NAME:</label>
+          <input type="text" id="gb-name" placeholder="e.g. John Q. TrustingPerson" maxlength="60" autocomplete="name">
+        </div>
+        <div class="form-row">
+          <label for="gb-location">YOUR COUNTRY / CITY:</label>
+          <input type="text" id="gb-location" placeholder="e.g. USA, Internet" maxlength="60">
+        </div>
+        <div class="form-row">
+          <label for="gb-msg">YOUR MESSAGE TO THE PRINCE:</label>
+          <textarea id="gb-msg" placeholder="Tell the Prince what you think of his website. He reads every message personally. (Except when avoiding Interpol.)" maxlength="500"></textarea>
+        </div>
+        <div class="form-row" style="text-align:center;">
+          <button type="submit" class="submit-btn">📖 SIGN THE ROYAL GUESTBOOK</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- EXISTING GUESTBOOK ENTRIES -->
+  <div style="margin-bottom:12px;">
+    <p style="color:var(--gold);font-size:14px;font-weight:bold;font-family:var(--font-mono);">
+      📖 GUESTBOOK ENTRIES — <span id="entryCount">6</span> DISTINGUISHED VISITORS HAVE SIGNED:
+    </p>
+  </div>
+
+  <div class="guestbook-entries" id="gbEntries">
+    <!-- Seeded entries -->
+    <div class="gb-entry">
+      <div class="gb-entry-name">TrustingInternetUser1994</div>
+      <div class="gb-entry-meta">📍 Ohio, USA &nbsp;|&nbsp; 📅 March 14, 2001</div>
+      <div class="gb-entry-msg">Very legitimate website. I sent the $500 processing fee and am still waiting for my $14,100,000. The Prince says it will arrive "very soon." I believe him.</div>
+    </div>
+    <div class="gb-entry">
+      <div class="gb-entry-name">AdewaleOkonkwoIII_Official</div>
+      <div class="gb-entry-meta">📍 Lagos, Nigeria &nbsp;|&nbsp; 📅 January 1, 2001</div>
+      <div class="gb-entry-msg">GREETINGS. THIS IS THE PRINCE SIGNING HIS OWN GUESTBOOK TO CONFIRM THAT THIS WEBSITE IS REAL. ALSO MY UNCLE CHUKWUEMEKA DID NOT WRITE THIS ENTRY. — THE PRINCE</div>
+    </div>
+    <div class="gb-entry">
+      <div class="gb-entry-name">SuspiciousDoug</div>
+      <div class="gb-entry-meta">📍 Florida, USA &nbsp;|&nbsp; 📅 June 22, 2001</div>
+      <div class="gb-entry-msg">I met the Prince once at a gas station in Tampa. He seemed very royal. 10 out of 10 would trust with large sum of money.</div>
+    </div>
+    <div class="gb-entry">
+      <div class="gb-entry-name">InterpoolAgentSmith</div>
+      <div class="gb-entry-meta">📍 Geneva, Switzerland &nbsp;|&nbsp; 📅 September 9, 2001</div>
+      <div class="gb-entry-msg">Hello. I am just a normal internet user and definitely not from Interpol. This is a very normal website. Nothing to investigate here. Enjoy your day. — Normal Person</div>
+    </div>
+    <div class="gb-entry">
+      <div class="gb-entry-name">Chukwuemeka_NotTheUncle</div>
+      <div class="gb-entry-meta">📍 Lagos, Nigeria &nbsp;|&nbsp; 📅 February 2, 2001</div>
+      <div class="gb-entry-msg">Hello. I am a completely unrelated person named Chukwuemeka. I am definitely NOT the Prince's uncle. This website is a scam. Do not send money. — A Friend</div>
+    </div>
+    <div class="gb-entry">
+      <div class="gb-entry-name">YeOldeInternetExplorer</div>
+      <div class="gb-entry-meta">📍 The Internet &nbsp;|&nbsp; 📅 December 31, 2001</div>
+      <div class="gb-entry-msg">Website looks best in Internet Explorer 6 at 800x600 as recommended. Certified most legitimate website of the year 2001. GEOCITIES APPROVES.</div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="royal-footer">
+  <p class="ft">© 2001–2025 THE OFFICIAL ROYAL WEB PRESENCE OF PRINCE ADEWALE OLUSEGUN MUHAMMADU OKONKWO III</p>
+  <p class="ft sm">THIS WEBSITE IS A PARODY. GUESTBOOK ENTRIES ARE STORED IN YOUR BROWSER ONLY.</p>
+</footer>
+
+<script type="module" src="/assets/js/main.js"></script>
+<script>
+  // Guestbook — localStorage only, no backend
+  const SEED_COUNT = 6;
+  const form = document.getElementById('guestbookForm');
+  const entriesEl = document.getElementById('gbEntries');
+  const countEl = document.getElementById('entryCount');
+
+  const loadEntries = () => {
+    const saved = JSON.parse(localStorage.getItem('tnp-gb') || '[]');
+    saved.forEach(e => {
+      const div = document.createElement('div');
+      div.className = 'gb-entry';
+      div.innerHTML = `
+        <div class="gb-entry-name">${e.name}</div>
+        <div class="gb-entry-meta">📍 ${e.loc} &nbsp;|&nbsp; 📅 ${e.date}</div>
+        <div class="gb-entry-msg">${e.msg}</div>`;
+      entriesEl.prepend(div);
+    });
+    countEl.textContent = SEED_COUNT + saved.length;
+  };
+
+  form?.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = document.getElementById('gb-name').value.trim();
+    const loc  = document.getElementById('gb-location').value.trim();
+    const msg  = document.getElementById('gb-msg').value.trim();
+    if (!name || !msg) { alert('THE PRINCE REQUIRES YOUR NAME AND MESSAGE.'); return; }
+
+    const now = new Date().toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
+    const entry = { name: name || 'Anonymous', loc: loc || 'The Internet', msg, date: now };
+
+    const saved = JSON.parse(localStorage.getItem('tnp-gb') || '[]');
+    saved.unshift(entry);
+    localStorage.setItem('tnp-gb', JSON.stringify(saved.slice(0, 50)));
+
+    const div = document.createElement('div');
+    div.className = 'gb-entry';
+    div.innerHTML = `
+      <div class="gb-entry-name">${entry.name}</div>
+      <div class="gb-entry-meta">📍 ${entry.loc} &nbsp;|&nbsp; 📅 ${entry.date}</div>
+      <div class="gb-entry-msg">${entry.msg}</div>`;
+    entriesEl.prepend(div);
+    countEl.textContent = SEED_COUNT + saved.length;
+    form.reset();
+    alert('👑 THE PRINCE THANKS YOU FOR SIGNING HIS ROYAL GUESTBOOK!\n\nYour entry has been recorded. The Prince will read it personally between:\n— Monitoring Uncle Chukwuemeka\n— Avoiding Interpol\n— Managing the broken fax machine');
+  });
+
+  loadEntries();
+</script>
+</body>
+</html>
